@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/lepakshi-reddy/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0867-transpose-matrix](https://github.com/lepakshi-reddy/Leetcode/tree/master/0867-transpose-matrix) |
 | [1470-shuffle-the-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -25,4 +26,24 @@
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/lepakshi-reddy/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
