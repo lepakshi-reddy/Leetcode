@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/lepakshi-reddy/Leetcode/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/lepakshi-reddy/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -13,6 +14,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/lepakshi-reddy/Leetcode/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/lepakshi-reddy/Leetcode/tree/master/0867-transpose-matrix) |
 ## Simulation
 |  |
@@ -35,6 +37,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/lepakshi-reddy/Leetcode/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
