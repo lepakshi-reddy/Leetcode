@@ -37,6 +37,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -54,8 +55,21 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/lepakshi-reddy/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+## String
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
