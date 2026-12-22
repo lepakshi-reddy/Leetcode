@@ -10,6 +10,6 @@ class Solution {
         int remove=Math.max(0,f.size()-k);
         int ans=0;
         for(int i=0;i<remove;i++) ans+=f.get(i);
-        return ans;
+        return ans;  
     }
 }
