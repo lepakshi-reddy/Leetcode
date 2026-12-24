@@ -42,10 +42,12 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/lepakshi-reddy/Leetcode/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/lepakshi-reddy/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/lepakshi-reddy/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -72,4 +74,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/lepakshi-reddy/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
