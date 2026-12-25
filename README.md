@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lepakshi-reddy/Leetcode/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/lepakshi-reddy/Leetcode/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -31,6 +32,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lepakshi-reddy/Leetcode/tree/master/0027-remove-element) |
 | [0876-middle-of-the-linked-list](https://github.com/lepakshi-reddy/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
