@@ -13,6 +13,7 @@
 | [1470-shuffle-the-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/lepakshi-reddy/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/lepakshi-reddy/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -24,6 +25,7 @@
 | ------- |
 | [0867-transpose-matrix](https://github.com/lepakshi-reddy/Leetcode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/lepakshi-reddy/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -40,6 +42,7 @@
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/lepakshi-reddy/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/lepakshi-reddy/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -60,6 +63,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/lepakshi-reddy/Leetcode/tree/master/0268-missing-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lepakshi-reddy/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/lepakshi-reddy/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
